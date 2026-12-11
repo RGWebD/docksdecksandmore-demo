@@ -1,0 +1,28 @@
+# Docks, Decks & More
+> Docks, Decks and More, Inc. is a family-owned marine and residential construction company in Jacksonville Beach, Florida, building docks, floating docks, decks, boat houses, boat lifts and bulkheads in Northeast Florida and South Georgia since 2001.
+
+- Phone: (904) 226-3688
+- Email: maustin@docksdecksandmore.com
+- Office: 1125 14th Ave North, Jacksonville Beach, FL 32250
+- Hours: Monday–Friday 7 AM–6 PM; Saturday and Sunday closed
+- Google rating: 4.9 from 8 reviews
+- Serves: Jacksonville, Jacksonville Beach, Orange Park, St. Augustine, and the wider North Florida / South Georgia area
+
+## Services
+- [Docks & Floating Docks](https://rgwebd.github.io/docksdecksandmore-demo/services/docks-floating-docks/): Custom dock and floating dock construction and repair in Jacksonville, built with installation techniques that keep the impact on the shoreline and marine wildlife as low as possible.
+- [Decks](https://rgwebd.github.io/docksdecksandmore-demo/services/decks/): Wood and composite deck construction and repair in Jacksonville, designed to blend into your home and built to last.
+- [Boat Houses & Boat Lifts](https://rgwebd.github.io/docksdecksandmore-demo/services/boat-houses-boat-lifts/): Boat house and boat lift construction and repair in Jacksonville, from a single lift to a multi-story boat house with storage, electricity and plumbing.
+- [Bulkheads](https://rgwebd.github.io/docksdecksandmore-demo/services/bulkheads/): Vinyl and wood bulkhead construction and repair in Jacksonville to hold your shoreline against erosion, waves and rising tides.
+
+## Service areas
+- [Jacksonville](https://rgwebd.github.io/docksdecksandmore-demo/service-areas/jacksonville/): Docks, decks, bulkheads, boat houses and boat lifts across Jacksonville's rivers, creeks and marshes.
+- [Jacksonville Beach](https://rgwebd.github.io/docksdecksandmore-demo/service-areas/jacksonville-beach/): Our home base. Custom decks and waterfront construction for Jacksonville Beach homes.
+- [Orange Park](https://rgwebd.github.io/docksdecksandmore-demo/service-areas/orange-park/): Boat docks, decks and boat houses for Orange Park waterfront homes.
+- [St. Augustine](https://rgwebd.github.io/docksdecksandmore-demo/service-areas/st-augustine/): Dock construction and bulkhead work for St. Augustine waterfront properties.
+
+## Pages
+- [About](https://rgwebd.github.io/docksdecksandmore-demo/about/)
+- [Gallery](https://rgwebd.github.io/docksdecksandmore-demo/gallery/)
+- [Reviews](https://rgwebd.github.io/docksdecksandmore-demo/reviews/)
+- [FAQ](https://rgwebd.github.io/docksdecksandmore-demo/faq/)
+- [Contact and quote](https://rgwebd.github.io/docksdecksandmore-demo/contact/)
