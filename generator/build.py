@@ -27,7 +27,7 @@ def foot(pre):
 <div><h2>Services</h2><ul>{s}<li><a href="{pre}services/">All services</a></li></ul></div>
 <div><h2>Areas</h2><ul>{a}<li><a href="{pre}service-areas/">All areas</a></li></ul></div>
 <div><h2>Hours</h2><ul class="hrs">{h}</ul><p><a href="{pre}about/">About</a> · <a href="{pre}gallery/">Gallery</a> · <a href="{pre}reviews/">Reviews</a> · <a href="{pre}faq/">FAQ</a> · <a href="{pre}contact/">Contact</a></p></div></div>
-<p class="wrap fine">© {LEGAL} · <span class="egg-hint">Psst: type <kbd>sunset</kbd></span></p></footer>
+<p class="wrap fine">© {LEGAL} · Design preview by RGWebD · <span class="egg-hint">Psst: type <kbd>sunset</kbd></span></p></footer>
 <nav class="mbar" aria-label="Quick contact"><a href="tel:{TEL}">Call</a><a href="sms:{TEL}">Text</a><a href="{pre}contact/#quote" class="q">Free quote</a></nav>
 <a class="demo" href="https://rgwebd.github.io/" rel="noopener">Design preview by RGWebD</a>'''
 def ld_biz(pre):

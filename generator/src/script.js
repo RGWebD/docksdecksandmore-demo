@@ -50,9 +50,9 @@ const onS=()=>{tk=false;const sp=scrollY/Math.max(1,D.scrollHeight-innerHeight);
 addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
 // marsh grass canvases
 $$('canvas.grass').forEach(cv=>{const cx=cv.getContext('2d');let W,H,bl=[],run=false,t0=0;const DPR=Math.min(2,devicePixelRatio||1);
- const size=()=>{W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);const n=Math.min(420,Math.round(W/3.2));bl=[];for(let k=0;k<n;k++){const z=Math.random();bl.push({x:Math.random()*W,h:H*(.35+z*.65),w:1+z*2.4,z,ph:Math.random()*6.28,c:z})}bl.sort((a,b)=>a.z-b.z);ff=[];for(let k=0;k<Math.round(W/60);k++)ff.push({x:Math.random()*W,y:H*(.2+Math.random()*.6),p:Math.random()*6.28})};
+ const size=()=>{W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);const n=Math.min(420,Math.round(W/3.2));bl=[];for(let k=0;k<n;k++){const z=Math.random();bl.push({x:Math.random()*W,h:H*(.3+z*.7),w:1+z*2.4,z,ph:Math.random()*6.28,c:z})}bl.sort((a,b)=>a.z-b.z);ff=[];for(let k=0;k<Math.round(W/60);k++)ff.push({x:Math.random()*W,y:H*(.2+Math.random()*.6),p:Math.random()*6.28})};
  let ff=[];
- const draw=t=>{cx.clearRect(0,0,W,H);for(const b of bl){const sw=Math.sin(t/1400+b.ph+b.x/180)*(6+b.z*14);cx.strokeStyle=`rgba(${Math.round(60+b.c*120)},${Math.round(36+b.c*80)},${Math.round(50+b.c*20)},${.55+b.z*.45})`;cx.lineWidth=b.w;cx.beginPath();cx.moveTo(b.x,H);cx.quadraticCurveTo(b.x+sw*.3,H-b.h*.55,b.x+sw,H-b.h);cx.stroke()}
+ const draw=t=>{cx.clearRect(0,0,W,H);for(const b of bl){const sw=Math.sin(t/1400+b.ph+b.x/180)*(6+b.z*14);cx.strokeStyle=b.z>.8?`rgba(214,160,74,${.7})`:`rgba(${Math.round(40+b.z*50)},${Math.round(22+b.z*24)},${Math.round(48+b.z*20)},${.75+b.z*.25})`;cx.lineWidth=b.w;cx.beginPath();cx.moveTo(b.x,H);cx.quadraticCurveTo(b.x+sw*.3,H-b.h*.55,b.x+sw,H-b.h);cx.stroke()}
   for(const f of ff){const a=(Math.sin(t/600+f.p)+1)/2;cx.fillStyle=`rgba(255,225,140,${a*.9})`;cx.beginPath();cx.arc(f.x+Math.sin(t/2000+f.p)*20,f.y+Math.cos(t/1700+f.p)*10,1.6+a*1.4,0,7);cx.fill()}};
  const loop=t=>{if(!run)return;draw(t);requestAnimationFrame(loop)};
  size();draw(0);addEventListener('resize',()=>{size();draw(performance.now())});

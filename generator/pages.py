@@ -25,7 +25,7 @@ def walk_block(pre):
     panels=''.join(f'<div class="w-panel" role="tabpanel" id="wp{i}" aria-labelledby="wt{i}"{"" if i==0 else " hidden"}><div class="w-ph">{img(ph,pre,sizes="(max-width:760px) 92vw, 40vw")}</div><div><p class="kick">Stretch {n} · {k}</p><h3>{t}</h3><p>{d}</p><a class="btn ghost" href="{pre}services/{s}/">See {t.lower()} work</a></div></div>' for i,(n,t,k,s,ph,d) in enumerate(WALK))
     return f'''<section class="sec walk" id="walk">{sec_h("The walk","What can we build between your back door and deep water?","Most waterfront lots need a few of these. Tap a stretch of the walk to see it.")}<div class="wrap"><div class="w-stage">{walk_svg()}</div><div class="w-tabs" role="tablist" aria-label="Stretches of the walk">{tabs}</div>{panels}</div></section>'''
 def tide_gauge():
-    rows=[(str(SINCE),"Building in Northeast Florida since","yr"),(RATING,f"Google rating from {RCOUNT} reviews","st"),("1000","Pounds a typical float supports","lb"),("5","Days a week, 7 AM to 6 PM","dy")]
+    rows=[(str(SINCE),"The year we started building in Jacksonville","yr"),(RATING,f"Google rating from {RCOUNT} reviews","st"),("1000","Pounds a typical float supports","lb"),("5","Days a week, 7 AM to 6 PM","dy")]
     out=''
     for v,l,c in rows:
         digs=''.join(f'<span class="od"><span style="--n:{d}">0123456789</span></span>' if d.isdigit() else f'<span class="odx">{d}</span>' for d in v)

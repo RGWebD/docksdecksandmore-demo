@@ -197,7 +197,7 @@ canvas.grass{position:absolute;left:0;right:0;bottom:0;width:100%;height:38%;z-i
 .egg{position:fixed;inset:0;z-index:90;pointer-events:none;background:radial-gradient(circle at 50% 120%,rgba(255,179,71,.6),transparent 60%);animation:egg 3.5s forwards}@keyframes egg{0%{opacity:0}20%,70%{opacity:1}100%{opacity:0}}
 .egg b{position:absolute;left:50%;top:40%;transform:translateX(-50%);font:italic 3rem var(--fs);color:#fff;text-shadow:0 4px 30px #ff7a59}
 @media(max-width:1000px){.h-g,.ph-g,.two,.pt-g{grid-template-columns:1fr}.svc-grid,.tg-row{grid-template-columns:1fr 1fr}.st-list,.st-list:has(> :nth-child(4):last-child){grid-template-columns:1fr 1fr}.fgrid{grid-template-columns:1fr 1fr}.spec{position:static}.w-panel{grid-template-columns:1fr}.g-grid.gal{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:760px){.mbar{display:grid}.demo{bottom:80px}.hero{padding:34px 0 80px;min-height:0}.h-g{gap:30px}
+@media(max-width:760px){.mbar{display:grid}.demo{display:none}.hero{padding:34px 0 80px;min-height:0}.h-g{gap:30px}
 .svc-grid,.tg-row,.st-list,.st-list:has(> :nth-child(4):last-child),.fgrid,.qf{grid-template-columns:1fr}.g-grid,.g-grid.gal{grid-template-columns:1fr 1fr}
 .w-tabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.w-tabs button{padding:10px 4px;font-size:.78rem;text-align:center}.w-lab{display:none}
 .hero h1{font-size:clamp(2.7rem,13vw,4rem)}.pt-v b{font-size:3.6rem}.btn.xl{min-height:54px;padding:0 20px;font-size:1rem;max-width:100%}.stack-ph .tall{width:86%}}

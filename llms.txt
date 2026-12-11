@@ -9,10 +9,10 @@
 - Serves: Jacksonville, Jacksonville Beach, Orange Park, St. Augustine, and the wider North Florida / South Georgia area
 
 ## Services
-- [Docks & Floating Docks](https://rgwebd.github.io/docksdecksandmore-demo/services/docks-floating-docks/): Custom dock and floating dock construction and repair in Jacksonville, built with installation techniques that keep the impact on the shoreline and marine wildlife as low as possible.
 - [Decks](https://rgwebd.github.io/docksdecksandmore-demo/services/decks/): Wood and composite deck construction and repair in Jacksonville, designed to blend into your home and built to last.
-- [Boat Houses & Boat Lifts](https://rgwebd.github.io/docksdecksandmore-demo/services/boat-houses-boat-lifts/): Boat house and boat lift construction and repair in Jacksonville, from a single lift to a multi-story boat house with storage, electricity and plumbing.
 - [Bulkheads](https://rgwebd.github.io/docksdecksandmore-demo/services/bulkheads/): Vinyl and wood bulkhead construction and repair in Jacksonville to hold your shoreline against erosion, waves and rising tides.
+- [Docks & Floating Docks](https://rgwebd.github.io/docksdecksandmore-demo/services/docks-floating-docks/): Custom dock and floating dock construction and repair in Jacksonville, built with installation techniques that keep the impact on the shoreline and marine wildlife as low as possible.
+- [Boat Houses & Boat Lifts](https://rgwebd.github.io/docksdecksandmore-demo/services/boat-houses-boat-lifts/): Boat house and boat lift construction and repair in Jacksonville, from a single lift to a multi-story boat house with storage, electricity and plumbing.
 
 ## Service areas
 - [Jacksonville](https://rgwebd.github.io/docksdecksandmore-demo/service-areas/jacksonville/): Docks, decks, bulkheads, boat houses and boat lifts across Jacksonville's rivers, creeks and marshes.
